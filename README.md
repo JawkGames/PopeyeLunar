@@ -1,2 +1,4 @@
-# PopeyeLunar
-Original 3D lunar delivery and precision landing arcade game by Jawk Games
+# Popeye Lunar
+A civilian 3D lunar cargo and precision landing arcade game by Jawk Games. Deliver supplies to glowing landing pads, conserve fuel, and slow down before touching down. Six original moons with unique gravity and gusts; 30 missions including six final rescue runs. Stars, wardrobe, daily rewards, optional rewarded continues, bilingual English/Turkish and local progress.
+Controls: arrow/WASD lateral steering, Space/up thrust, down brake, E spinach fuel boost; touch controls on mobile. Web rewards are clearly marked test simulation. Separate Android/iOS AdMob configurations.
+Development: npm ci, npm test, npm run build, npm run check (Chromium path via CHROME_PATH). Capacitor Android/iOS: npx cap sync, Android Studio and Xcode. Real-device FPS and real ad serving are not verified. No store publication or signed build.
